@@ -13,7 +13,7 @@ A collection of links to AC6 related content.
 - Add a link to your content!
 
 ## Slides
-- All AC5 slides are available [here](https://github.com/Network-Automation-Forum/handyinfo/tree/main/docs/autocon_coverage/slides/AutoCon6)!
+- All AC6 slides are available [here](https://github.com/Network-Automation-Forum/handyinfo/tree/main/docs/autocon_coverage/slides/AutoCon6)!
 
 ## Workshops
 - Add a link to your content!
