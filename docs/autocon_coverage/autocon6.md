@@ -23,3 +23,7 @@ A collection of links to AC6 related content.
 ### I 💖 YANG. Said No Python Developer Ever
 
 - [Demo code repo](https://github.com/ubaumann/slides_autocon6_2026)
+
+### Wouldn't It Be Cool If...
+
+- [Companion guide](https://www.seanmahoney.ai/autocon6-companion.html): every tool, library, repo and idea mentioned in the talk, on one page, with what's built and what isn't
