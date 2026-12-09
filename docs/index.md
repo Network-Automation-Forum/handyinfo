@@ -13,6 +13,7 @@ Some of the info we find handy is from past AutoCon events:
 - [AutoCon 3](autocon_coverage/autocon3.md)
 - [AutoCon 4](autocon_coverage/autocon4.md)
 - [AutoCon 5](autocon_coverage/autocon5.md)
+- [AutoCon 6](autocon_coverage/autocon6.md)
 
 ## About this repo...
 
