@@ -3,7 +3,7 @@
 A collection of links to AC6 related content.
 
 ## Blogs
-- Add a link to your content!
+- AutoCon 6 Tucson: AI as a First-Class Network Automation Citizen - https://www.bitsinflight.com/autocon-6-ai-first-class-citizen/
 
 ## Podcasts
 - Add a link to your content!
